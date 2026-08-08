@@ -1,0 +1,4 @@
+interface:
+  display_name: "FeiyangCut"
+  short_description: "面向中文口播的可复现AI剪辑、字幕、动效与质量检查工作流"
+  default_prompt: "Use $feiyangcut to turn my talking-head footage into a reviewed, reproducible short-video edit."
